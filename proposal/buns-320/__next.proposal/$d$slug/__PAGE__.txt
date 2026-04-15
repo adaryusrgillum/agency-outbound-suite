@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[91652,["/agency-outbound-suite/_next/static/chunks/0dbhjjzl8qfwv.js","/agency-outbound-suite/_next/static/chunks/090.g3bjeou0_.js","/agency-outbound-suite/_next/static/chunks/02zh59z8dl~zn.js"],"default"]
+3:I[97367,["/agency-outbound-suite/_next/static/chunks/0dbhjjzl8qfwv.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"business":{"id":320,"slug":"buns-320","name":"BUNS","email":null,"website":null,"originalData":{"Rank":1437,"Company Name":"BUNS","City":"354 US Hwy 33 E Weston","Address":"354 US Hwy 33 E Weston, WV 26452","Phone":"304-997-8332","Email":"","Website":"","Profile URL":"https://www.lcchamber.org/connections/53012-buns/","Directory URL":"https://www.lcchamber.org/directory/","Score":83,"Confidence":"high","Domain":"lcchamber.org","Quality Signals":"directory-source, weston-lewis-directory, wv-address, directory-verified","Lead Key":"name-phone:buns:3049978332"}}}],[["$","script","script-0",{"src":"/agency-outbound-suite/_next/static/chunks/090.g3bjeou0_.js","async":true}],["$","script","script-1",{"src":"/agency-outbound-suite/_next/static/chunks/02zh59z8dl~zn.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"54JkDb5tnSFxbd3XKjdiZ"}
+5:null
