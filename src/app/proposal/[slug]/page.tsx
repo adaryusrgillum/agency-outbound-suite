@@ -16,7 +16,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
 }
 
 export async function generateStaticParams() {
-  // Option: to prebuild all pages, uncomment below.
-  // We'll limit to empty to let them build dynamically to save time during dev
-  return [];
+  return businessesData.map((b: any) => ({
+    slug: b.slug,
+  }));
 }

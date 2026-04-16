@@ -33,15 +33,17 @@ export default function Dashboard() {
     return { total, withEmail, highValue };
   }, []);
 
+  const LIVE_URL = 'https://adaryusrgillum.github.io/agency-outbound-suite';
+
   const handleCopyLink = (slug: string) => {
-    const url = `${window.location.origin}/proposal/${slug}`;
+    const url = `${LIVE_URL}/proposal/${slug}`;
     navigator.clipboard.writeText(url);
     // Fake toast generic trick
-    alert('Dynamic Proposal Link copied to clipboard!');
+    alert('Live Proposal Link copied to clipboard!');
   };
 
   const getEmailTemplate = (business: any, template: 'audit' | 'value' | 'short') => {
-    const proposalUrl = `${window.location.origin}/proposal/${business.slug}`;
+    const proposalUrl = `${LIVE_URL}/proposal/${business.slug}`;
     if (template === 'audit') {
       return {
         subject: `Question about ${business.name}'s website infrastructure`,
